@@ -26,6 +26,7 @@ A curated list of **free APIs for academic research, scientific data, and paper 
 | [data.gov APIs](https://api.data.gov/) | Thousands | Free key | US government datasets |
 | [Eurostat](https://ec.europa.eu/eurostat/web/json-and-unicode-web-services) | EU stats | No | European statistics |
 | [UN Data API](https://data.un.org/Host.aspx?Content=API) | Global stats | No | International development data |
+| [Fonsora Data Catalog](https://fonsora.net/agents/) | Statistical dataset editions with source and reuse metadata | No | Finding, querying and verifying open datasets |
 
 ## Science & Patents
 
